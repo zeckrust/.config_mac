@@ -69,6 +69,30 @@ automatically-unhide-macos-hidden-apps = false
 [workspace-to-monitor-force-assignment]
 	5 = 'secondary'
 
+[[on-window-detected]]
+if.app-id = "dev.zed.Zed"
+  run = 'move-node-to-workspace 1'
+
+[[on-window-detected]]
+if.app-id = "com.linear"
+  run = 'move-node-to-workspace 2'
+
+[[on-window-detected]]
+if.app-id = "com.tinyspeck.slackmacgap"
+  run = 'move-node-to-workspace 3'
+
+[[on-window-detected]]
+if.app-id = "com.mitchellh.ghostty"
+  run = 'move-node-to-workspace 4'
+
+[[on-window-detected]]
+if.app-id = "com.google.Chrome"
+  run = 'move-node-to-workspace 5'
+
+[[on-window-detected]]
+if.app-id = "com.spotify.client"
+  run = 'move-node-to-workspace 4'
+
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
 # 'main' binding mode must be always presented
@@ -107,10 +131,10 @@ automatically-unhide-macos-hidden-apps = false
     cmd-comma = 'layout accordion horizontal vertical'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#focus
-    cmd-h = 'focus left'
-    cmd-j = 'focus down'
-    cmd-k = 'focus up'
-    cmd-l = 'focus right'
+    cmd-alt-h = 'focus left'
+    cmd-alt-j = 'focus down'
+    cmd-alt-k = 'focus up'
+    cmd-alt-l = 'focus right'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move
     cmd-shift-h = 'move left'
